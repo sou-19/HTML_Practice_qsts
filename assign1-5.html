@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canvas Drawing Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 30px;
+    }
+    canvas {
+      border: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Simple Canvas Drawing</h1>
+  <canvas id="myCanvas" width="400" height="300"></canvas>
+
+  <script>
+  
+    const canvas = document.getElementById('myCanvas');
+    const ctx = canvas.getContext('2d');
+
+  
+    ctx.fillStyle = 'skyblue';
+    ctx.fillRect(50, 50, 150, 100);
+
+    
+    ctx.beginPath();
+    ctx.arc(300, 100, 50, 0, Math.PI * 2); 
+    ctx.fillStyle = 'lightcoral';
+    ctx.fill();
+    ctx.closePath();
+
+   
+    ctx.beginPath();
+    ctx.moveTo(50, 200);
+    ctx.lineTo(350, 250);
+    ctx.strokeStyle = 'green';
+    ctx.lineWidth = 4;
+    ctx.stroke();
+    ctx.closePath();
+  </script>
+
+</body>
+</html>

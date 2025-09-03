@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Responsive Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0 10px;
+      background-color: #f9f9f9;
+    }
+    header, nav, main, aside, footer {
+      background: rgb(255, 255, 255);
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      padding: 8px 12px;
+      background-color: skyblue;
+      border-radius: 4px;
+    }
+    nav a:hover {
+      background-color: blue;
+    }
+    .content {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    main {
+      flex: 2;
+      min-width: 200px;
+    }
+    aside {
+      flex: 1;
+      min-width: 150px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    /* Responsive: stack columns on small screens */
+    @media (max-width: 600px) {
+      .content {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Simple Responsive Page</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+    <main>
+      <h2>Main Content</h2>
+      <p>This is the main content area. Resize the browser window to see how the layout changes.</p>
+    </main>
+    <aside>
+      <h3>Sidebar</h3>
+      <p>Additional links or info can go here.</p>
+    </aside>
+  </div>
+
+  <footer>
+    &copy; 2025 Simple Page. All rights reserved.
+  </footer>
+
+</body>
+</html>
