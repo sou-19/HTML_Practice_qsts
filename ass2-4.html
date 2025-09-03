@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>List Style Properties Demo</title>
+  <style>
+    /* Style for unordered list */
+    ul {
+      list-style-type: square;  /* square bullets */
+      padding-left: 20px;
+      color: #2a9d8f;
+    }
+
+    /* Style for ordered list */
+    ol {
+      list-style-type: decimal-leading-zero; /* 01, 02, 03... */
+      padding-left: 20px;
+      color: #264653;
+    }
+
+    /* Nested unordered list */
+    ul ul {
+      list-style-type: circle; /* circle bullets inside */
+      color: #e76f51;
+      margin-top: 5px;
+    }
+
+    /* Change bullet position */
+    ul.position-inside {
+      list-style-position: inside;
+      background-color: #f4a261;
+      padding: 10px;
+      color: #fff;
+    }
+
+    /* Custom bullet using image */
+    ul.custom-bullet {
+      list-style-image: url('https://cdn-icons-png.flaticon.com/512/32/32195.png');
+      padding-left: 40px;
+    }
+
+    /* Styling list items */
+    li {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>List Style Properties</h1>
+
+  <h2>Unordered List (Square Bullets)</h2>
+  <ul>
+    <li>Apples</li>
+    <li>Oranges
+      <ul>
+        <li>Blood Orange</li>
+        <li>Navel Orange</li>
+      </ul>
+    </li>
+    <li>Bananas</li>
+  </ul>
+
+  <h2>Ordered List (Leading Zero)</h2>
+  <ol>
+    <li>Wake up</li>
+    <li>Brush Teeth</li>
+    <li>Have Breakfast</li>
+  </ol>
+
+  <h2>Unordered List with Bullets Inside</h2>
+  <ul class="position-inside">
+    <li>Item One</li>
+    <li>Item Two</li>
+    <li>Item Three</li>
+  </ul>
+
+  <h2>Unordered List with Custom Image Bullets</h2>
+  <ul class="custom-bullet">
+    <li>Custom bullet 1</li>
+    <li>Custom bullet 2</li>
+    <li>Custom bullet 3</li>
+  </ul>
+
+</body>
+</html>

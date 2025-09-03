@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>basic css selectors</title>
+  <style>
+    /* Element selector */
+    p {
+      color: blue;
+      font-size: 16px;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: rgb(255, 255, 0);
+      font-weight: bold;
+    }
+
+    /* ID selector */
+    #unique {
+      color: red;
+      font-size: 18px;
+    }
+
+    /* Group selector - styles all h2 and h3 */
+    h2, h3 {
+      color: green;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Descendant selector - styles <span> inside a <p> */
+    p span {
+      color: purple;
+      font-style: italic;
+    }
+
+    /* Attribute selector - styles all links with target="_blank" */
+    a[target="_blank"] {
+      color: orange;
+      text-decoration: none;
+    }
+
+    /* Pseudo-class selector - changes link color on hover */
+    a:hover {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Selectors for Beginners</h1>
+
+  <h2>Heading Level 2</h2>
+  <h3>Heading Level 3</h3>
+
+  <p>This paragraph is styled by the <strong>element selector</strong>.</p>
+
+  <p class="highlight">This paragraph uses the <strong>class selector</strong> (<code>.highlight</code>).</p>
+
+  <p id="unique">This paragraph uses the <strong>ID selector</strong> (<code>#unique</code>).</p>
+
+  <p>This paragraph contains a <span>span element</span> styled by a <strong>descendant selector</strong>.</p>
+
+  <p>Visit <a href="https://example.com" target="_blank">this external link</a> styled by an <strong>attribute selector</strong>.</p>
+
+  <p>Hover over <a href="#">this link</a> to see the <strong>pseudo-class selector</strong> in action.</p>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>div vs span Demo</title>
+  <style>
+    /* Style for div boxes */
+    .box {
+      background-color: #a0d8f1;
+      padding: 15px;
+      margin: 10px 0;
+      border: 2px solid #0077b6;
+    }
+
+    /* Style for span text */
+    .highlight {
+      color: #d00000;
+      font-weight: bold;
+      background-color: #ffe5e5;
+      padding: 2px 5px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Using &lt;div&gt; and &lt;span&gt; Tags</h1>
+
+  <div class="box">
+    This is a &lt;div&gt; element. It is a block-level container and takes up the full width available.
+  </div>
+
+  <p>
+    Here is some text with a 
+    <span class="highlight">highlighted span</span> inside it.
+    The &lt;span&gt; tag is inline and only takes the space needed.
+  </p>
+
+  <div class="box">
+    Another &lt;div&gt; element that can group other elements together.
+    <p>For example, a paragraph inside this div.</p>
+  </div>
+
+</body>
+</html>

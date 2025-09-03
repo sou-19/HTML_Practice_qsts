@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Font and Text Style Properties Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      font-size: 36px;
+      font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #005f73;
+      margin-top: 30px;
+      text-decoration: underline;
+    }
+
+    p.normal {
+      font-size: 16px;
+      font-weight: normal;
+      font-style: normal;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    p.italic {
+      font-style: italic;
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #7b2ff7;
+    }
+
+    p.bold {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #d62828;
+    }
+
+    p.uppercase {
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: #2a9d8f;
+      margin-bottom: 20px;
+    }
+
+    p.spaced {
+      letter-spacing: 4px;
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: #e76f51;
+    }
+
+    p.lineheight {
+      line-height: 2;
+      font-size: 16px;
+      color: #264653;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Font and Text Styles</h1>
+
+  <h2>Normal Text</h2>
+  <p class="normal">
+    This paragraph demonstrates normal font style, weight, and justified alignment. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  </p>
+
+  <h2>Italic Text</h2>
+  <p class="italic">
+    This paragraph shows the use of <code>font-style: italic;</code> to italicize text.
+  </p>
+
+  <h2>Bold Text</h2>
+  <p class="bold">
+    This paragraph uses <code>font-weight: bold;</code> to make the text bold.
+  </p>
+
+  <h2>Uppercase Text with Letter Spacing</h2>
+  <p class="uppercase">
+    This text is uppercase and uses letter spacing to spread out the letters.
+  </p>
+
+  <h2>Increased Letter Spacing</h2>
+  <p class="spaced">
+    Letter spacing can improve readability or add style by increasing space between letters.
+  </p>
+
+  <h2>Increased Line Height</h2>
+  <p class="lineheight">
+    Increasing the line height adds vertical space between lines of text, making it easier to read, especially in longer paragraphs.
+  </p>
+
+</body>
+</html>

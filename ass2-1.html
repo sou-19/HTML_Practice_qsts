@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS Priority Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+  <style>
+    
+    .text 
+    {
+      color: blue;         
+      font-size: 20px;
+      font-weight: normal;
+    }
+    .external-style
+     {
+      color: green;        
+     }
+  </style>
+
+  
+  <style>
+    
+    .important-style
+     {
+      color: purple !important;  
+     }
+  </style>
+
+
+</head>
+<body>
+
+ 
+  <style>
+    .text 
+    {
+      color: red;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .external-style
+    {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+
+
+  <h2>CSS Priority Demo</h2>
+
+ 
+  <p>This paragraph uses the browser default style (black, normal font size).</p>
+
+ 
+  <p class="external-style">This paragraph is styled by the external stylesheet (green, bold).</p>
+
+  
+  <p class="text">This paragraph is styled by the internal stylesheet (blue, 20px, normal).</p>
+
+  
+  <p class="text" style="color: orange; font-weight: bold;">
+    This paragraph has inline styles (orange, bold) overriding internal styles.
+  </p>
+
+  
+  <p class="important-style" style="color: teal !important;">
+    This paragraph uses inline !important (teal) which overrides internal !important (purple).
+  </p>
+
+  
+  <p class="important-style" style="color: pink;">
+    This paragraph uses inline style (pink) but internal !important (purple) wins.
+  </p>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSS Box Model Demo</title>
+  <style>
+    .box {
+      width: 300px;
+      height: 150px;
+      background-color: lightblue;
+
+      /* Padding adds space inside the box */
+      padding: 20px;
+
+      /* Border around padding */
+      border: 5px solid navy;
+
+      /* Margin adds space outside the border */
+      margin: 30px;
+
+      /* For clarity */
+      box-sizing: content-box;
+    }
+
+    /* A label to show margin area */
+    .container {
+      background-color: #f0f0f0;
+      padding: 10px;
+    }
+
+    /* Explanation text */
+    p {
+      font-family: Arial, sans-serif;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Box Model Properties</h1>
+
+  <div class="container">
+    <div class="box">
+      <p>This box has:</p>
+      <ul>
+        <li>Width: 300px</li>
+        <li>Height: 150px</li>
+        <li>Padding: 20px (space inside the box)</li>
+        <li>Border: 5px solid navy</li>
+        <li>Margin: 30px (space outside the box)</li>
+      </ul>
+    </div>
+  </div>
+
+  <p><strong>Note:</strong> The box-sizing is set to <code>content-box</code> which means width/height apply to content only.</p>
+
+</body>
+</html>
